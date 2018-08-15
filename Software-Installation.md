@@ -1,4 +1,7 @@
 You need to install below software/ tools to run the Java GUI
+* Java
+* Python 3.6.x
+* Python Packages
 
 # **Java**
 
