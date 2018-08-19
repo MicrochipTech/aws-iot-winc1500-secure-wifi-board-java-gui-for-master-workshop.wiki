@@ -1,4 +1,5 @@
-To use the Java GUI tool, you can download WINC1500 Secure Wi-Fi Board Setup Instruction Guide from below link: \
+To use the Java GUI tool, you can check the
+[WINC1500 Secure Wi-Fi Board Setup Instruction Guide](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-java-gui-for-master-workshop/blob/master/doc/master_workshop_secure_wifi_board_setup_instruction.pdf).
 
 You can also refer below getting started guide to get the information about using this Java GUI tool.
 
